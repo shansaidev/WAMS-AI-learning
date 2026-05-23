@@ -1,0 +1,5 @@
+# Temporary files
+tmp/
+
+# Ed Donner course materials (local only)
+docs/ed-donner/githib
