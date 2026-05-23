@@ -1,5 +1,5 @@
 # WAMS Week 1 — Implementation Specification
-## 19–25 May 2026 · Fresh Start · Both Java + Python Projects
+## 23–29 May 2026 · Fresh Start · Both Java + Python Projects
 
 > **Purpose:** This document is your engineering blueprint for Week 1.
 > You start both the Java WAMS platform and the Python AI layer from absolute zero.
@@ -23,14 +23,14 @@
 
 | # | Deliverable | Type | Target Day | Status |
 |---|-------------|------|------------|--------|
-| D1 | WAMS Java monorepo scaffold (Spring Boot 3.5 + Java 25) | Java | Mon 19 May | 🔴 |
-| D2 | PostgreSQL schema: customers, devices, warranties, claims | SQL | Mon 19 May | 🔴 |
-| D3 | Java ClaimsService: domain model + repository layer | Java | Tue–Wed | 🔴 |
-| D4 | Java REST API: POST /claims, GET /claims/{id} | Java | Thu | 🔴 |
-| D5 | Python wams-rag-service: FastAPI scaffold + health | Python | Sat | 🔴 |
-| D6 | Python wams-rag-service: warranty RAG chain working | Python | Sat | 🔴 |
-| D7 | Neo4j Aura: WAMS knowledge graph 20 nodes | Graph DB | Sun | 🔴 |
-| D8 | docker-compose: Java + Python + PostgreSQL + ChromaDB | DevOps | Sun | 🔴 |
+| D1 | WAMS Java monorepo scaffold (Spring Boot 3.5 + Java 25) | Java | Sat 23 May | 🔴 |
+| D2 | PostgreSQL schema: customers, devices, warranties, claims | SQL | Sat 23 May | 🔴 |
+| D3 | Java ClaimsService: domain model + repository layer | Java | Sun–Mon | 🔴 |
+| D4 | Java REST API: POST /claims, GET /claims/{id} | Java | Tue | 🔴 |
+| D5 | Python wams-rag-service: FastAPI scaffold + health | Python | Thu | 🔴 |
+| D6 | Python wams-rag-service: warranty RAG chain working | Python | Thu | 🔴 |
+| D7 | Neo4j Aura: WAMS knowledge graph 20 nodes | Graph DB | Fri | 🔴 |
+| D8 | docker-compose: Java + Python + PostgreSQL + ChromaDB | DevOps | Fri | 🔴 |
 
 ---
 
@@ -2313,5 +2313,5 @@ python neo4j_seed_wams.py
 ---
 
 *Document: WAMS Week 1 Implementation Specification*
-*Version: 1.0 · 19 May 2026 · Shanmugham*
+*Version: 1.0 · 23 May 2026 · Shanmugham*
 *Next: WAMS_Week2_Implementation_Spec.md*

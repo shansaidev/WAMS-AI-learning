@@ -1,5 +1,5 @@
 # WAMS AI — Week 1 Learning Plan
-## 19–25 May 2026 · Sasmita Course + Self-Study + Weekend Labs
+## 23–29 May 2026 · Sasmita Course + Self-Study + Weekend Labs
 
 ---
 
@@ -7,13 +7,13 @@
 
 | Day | Sasmita (1.5h) | Self-Study (1h) | Total |
 |-----|---------------|-----------------|-------|
-| Mon 19 May | M1: Agentic AI Essentials | Ed Core Wk1: First LLM API call | 2.5h |
-| Tue 20 May | M1: Autonomous Agents + HITL | Ed Core Wk1: Commercial AI product | 2.5h |
-| Wed 21 May | M1: Framework Overview | Ed Core Wk2: Structured output | 2.5h |
-| Thu 22 May | M1: Responsible AI | Ed Core Wk2: Chatbot project | 2.5h |
-| Fri 23 May | M2: Architecture Patterns start | WAMS architecture diagram | 2.5h |
-| **Sat 24 May** | — | **LAB: Python env + WAMS RAG prototype** | **3h** |
-| **Sun 25 May** | — | **LAB: Neo4j Aura — WAMS knowledge graph** | **3h** |
+| Sat 23 May | M1: Agentic AI Essentials | Ed Core Wk1: First LLM API call | 2.5h |
+| Sun 24 May | M1: Autonomous Agents + HITL | Ed Core Wk1: Commercial AI product | 2.5h |
+| Mon 25 May | M1: Framework Overview | Ed Core Wk2: Structured output | 2.5h |
+| Tue 26 May | M1: Responsible AI | Ed Core Wk2: Chatbot project | 2.5h |
+| Wed 27 May | M2: Architecture Patterns start | WAMS architecture diagram | 2.5h |
+| **Thu 28 May** | — | **LAB: Python env + WAMS RAG prototype** | **3h** |
+| **Fri 29 May** | — | **LAB: Neo4j Aura — WAMS knowledge graph** | **3h** |
 | **TOTAL** | | | **18.5h** |
 
 ---
@@ -48,7 +48,7 @@
 
 ---
 
-## MON 19 MAY — Sasmita M1: Agentic AI Essentials (1.5h)
+## SAT 23 MAY — Sasmita M1: Agentic AI Essentials (1.5h)
 
 ### Theory — What Sasmita Covers
 
@@ -104,7 +104,7 @@ WAMS Agents Inventory (identify during session):
 
 ---
 
-## MON 19 MAY — Self-Study: Ed Donner Core Wk1 (1h)
+## SAT 23 MAY — Self-Study: Ed Donner Core Wk1 (1h)
 
 ### Theory — LLM API Call Pattern in Python
 
@@ -149,7 +149,7 @@ TEST_CLAIMS = [
     {
         "product": "Samsung 1.5 Ton Split AC (Model: AR18BYNZABE)",
         "purchase_date": "2024-10-15",
-        "claim_date": "2026-05-19",
+        "claim_date": "2026-05-23",
         "issue": "Compressor not cooling",
         "region": "Tamil Nadu",
         "customer": "Rajesh Kumar"
@@ -157,7 +157,7 @@ TEST_CLAIMS = [
     {
         "product": "LG 8kg Front Load Washing Machine (Model: FHM1408BDL)",
         "purchase_date": "2025-01-20",
-        "claim_date": "2026-05-19",
+        "claim_date": "2026-05-23",
         "issue": "Drum bearing noise",
         "region": "Karnataka",
         "customer": "Priya Sharma"
@@ -165,7 +165,7 @@ TEST_CLAIMS = [
     {
         "product": "Voltas 1.5 Ton Window AC (Model: 185 DZA)",
         "purchase_date": "2023-06-01",
-        "claim_date": "2026-05-19",
+        "claim_date": "2026-05-23",
         "issue": "Gas leakage",
         "region": "Maharashtra",
         "customer": "Suresh Nair"
@@ -227,7 +227,7 @@ python warranty_eligibility_prompt.py
 
 ---
 
-## TUE 20 MAY — Sasmita M1: Autonomous Agents + HITL (1.5h)
+## SUN 24 MAY — Sasmita M1: Autonomous Agents + HITL (1.5h)
 
 ### Theory — Autonomous Agents and Human-in-the-Loop
 
@@ -272,7 +272,7 @@ Write this in your WAMS ADR (Architecture Decision Record)
 
 ---
 
-## TUE 20 MAY — Self-Study: Ed Core Wk1 Commercial AI Product (1h)
+## SUN 24 MAY — Self-Study: Ed Core Wk1 Commercial AI Product (1h)
 
 ### Theory — Python Async Pattern (Java Comparison)
 
@@ -340,7 +340,7 @@ for cat, years in [("AC", 3), ("WM", 1), ("REF", 5)]:
 
 ---
 
-## WED 21 MAY — Sasmita M1: Framework Overview (1.5h)
+## MON 25 MAY — Sasmita M1: Framework Overview (1.5h)
 
 ### Theory — LangChain, LangGraph, LlamaIndex Deep Comparison
 
@@ -416,7 +416,7 @@ wams-mcp-server:
 
 ---
 
-## WED 21 MAY — Self-Study: Ed Core Wk2 Structured Output (1h)
+## MON 25 MAY — Self-Study: Ed Core Wk2 Structured Output (1h)
 
 ### Theory — Pydantic Structured Output (Java Records Equivalent)
 
@@ -493,7 +493,7 @@ Field(ge=0, le=1)       ==  @Min(0) @Max(1) Bean Validation
 
 ---
 
-## THU 22 MAY — Sasmita M1: Responsible AI (1.5h)
+## TUE 26 MAY — Sasmita M1: Responsible AI (1.5h)
 
 ### Theory — Ethical and Responsible AI in Agentic Systems
 
@@ -544,7 +544,7 @@ Field(ge=0, le=1)       ==  @Min(0) @Max(1) Bean Validation
 
 ---
 
-## THU 22 MAY — Self-Study: Ed Core Wk2 Chatbot (1h)
+## TUE 26 MAY — Self-Study: Ed Core Wk2 Chatbot (1h)
 
 ### Lab Practice — WAMS Customer Support Chatbot
 
@@ -609,7 +609,7 @@ if __name__ == "__main__":
 
 ---
 
-## FRI 23 MAY — Sasmita M2: Architecture Patterns (1.5h)
+## WED 27 MAY — Sasmita M2: Architecture Patterns (1.5h)
 
 ### Theory — The Three Core Agent Architecture Patterns
 
@@ -670,7 +670,7 @@ Action: approve_claim(claim_id="CLM-001", clause="3.1")
 
 ---
 
-## FRI 23 MAY — Self-Study: WAMS Architecture Diagram (1h)
+## WED 27 MAY — Self-Study: WAMS Architecture Diagram (1h)
 
 ### Practice — Draw Your WAMS AI Architecture
 
@@ -713,7 +713,7 @@ Create this diagram in your notes or draw.io:
 **Write this ADR entry:**
 ```
 ADR-001: WAMS Polyglot Architecture Decision
-Date: 19 May 2026
+Date: 23 May 2026
 Status: Accepted
 
 Decision: Python for AI services, Java for business logic.
@@ -729,7 +729,7 @@ Communication: REST (primary), gRPC (where latency critical)
 
 ---
 
-## SAT 24 MAY — Weekend Lab 1 (3h): Python Environment + WAMS RAG Prototype
+## THU 28 MAY — Weekend Lab 1 (3h): Python Environment + WAMS RAG Prototype
 
 ### Infrastructure to Set Up
 
@@ -1086,7 +1086,7 @@ Run these 10 queries and record pass/fail:
 
 ---
 
-## SUN 25 MAY — Weekend Lab 2 (3h): Neo4j WAMS Knowledge Graph
+## FRI 29 MAY — Weekend Lab 2 (3h): Neo4j WAMS Knowledge Graph
 
 ### Infrastructure
 
@@ -1267,11 +1267,11 @@ MATCH (n)-[r]->(m) RETURN n, r, m LIMIT 50
 MATCH (n) RETURN labels(n) as type, count(n) as count
 ```
 
-**Target for Sunday:** 20 nodes created, all 4 verification queries returning correct data.
+**Target for Friday:** 20 nodes created, all 4 verification queries returning correct data.
 
 ---
 
-## Week 1 Checklist — Complete Before Monday 25 May
+## Week 1 Checklist — Complete Before Saturday 30 May
 
 ### Theory (Sasmita + Self-Study)
 - [ ] M1: Agentic AI vs AI Agent — can explain difference in 2 sentences
