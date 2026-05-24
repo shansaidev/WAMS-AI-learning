@@ -1,5 +1,5 @@
 # WAMS Week 2 — Implementation Specification
-## 30 May – 05 Jun 2026 · wams-rag-service + Neo4j Expansion
+## 01–07 Jun 2026 · wams-rag-service + Neo4j Expansion
 
 > **Purpose:** Engineering blueprint for Week 2.
 > Week 1 gave you scaffolds. Week 2 makes `wams-rag-service` fully functional:
@@ -23,9 +23,9 @@
 
 | # | Deliverable | Type | Target Day | Status |
 |---|-------------|------|------------|--------|
-| D1 | `wams-rag-service` full project structure | Python | Sat 30 May | 🔴 |
-| D2 | Warranty PDF ingestion pipeline + ChromaDB populated | Python | Sun–Mon | 🔴 |
-| D3 | LCEL RAG chain: retriever → prompt → LLM → parser | Python | Mon–Tue | 🔴 |
+| D1 | `wams-rag-service` full project structure | Python | Mon 01 Jun | 🔴 |
+| D2 | Warranty PDF ingestion pipeline + ChromaDB populated | Python | Tue–Wed | 🔴 |
+| D3 | LCEL RAG chain: retriever → prompt → LLM → parser | Python | Wed–Thu | 🔴 |
 | D4 | FastAPI: `/query` returning `WarrantyQueryResponse` | Python | Tue | 🔴 |
 | D5 | FastAPI: `/health` + `/debug/retrieve` endpoints | Python | Tue | 🔴 |
 | D6 | Docker image for `wams-rag-service` | DevOps | Thu | 🔴 |

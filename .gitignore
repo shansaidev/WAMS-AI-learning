@@ -2,4 +2,8 @@
 tmp/
 
 # Ed Donner course materials (local only)
-docs/ed-donner/githib
+# docs/ed-donner/githib
+github/
+mycode/
+# Ignore LibreOffice/OpenOffice lock files everywhere
+**/.~lock.*

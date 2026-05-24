@@ -1,5 +1,5 @@
 # WAMS AI — Week 2 Learning Plan
-## 30 May – 05 Jun 2026 · RAG Pipelines + Agent Internals + WAMS Build
+## 01–07 Jun 2026 · RAG Pipelines + Agent Internals + WAMS Build
 
 ---
 
@@ -7,13 +7,13 @@
 
 | Day | Sasmita (1.5h) | Self-Study / Build (1–3h) | Total |
 |-----|----------------|---------------------------|-------|
-| Sat 30 May | M2: Perception, Cognition, Action, Security | Ed Core Wk5: document loaders + text splitting | 2.5h |
-| Sun 31 May | M2: Reflection, Tool-use, Planning patterns | Ed Core Wk5: embeddings + ChromaDB | 2.5h |
-| Mon 01 Jun | M2: ReAct pattern — Reason + Act cycles | Ed Core Wk5: LCEL retriever chain | 2.5h |
-| Tue 02 Jun | M3: LangChain data ingestion deep-dive | WAMS: FastAPI scaffold + Docker setup | 2.5h |
-| Wed 03 Jun | M3: Text splitting strategies | WAMS: wire RAG chain into FastAPI /query | 2.5h |
-| **Thu 04 Jun** | — | **LAB: wams-rag-service end-to-end with citations** | **3h** |
-| **Fri 05 Jun** | — | **LAB: Neo4j 50 nodes + multi-hop Cypher queries** | **3h** |
+| Mon 01 Jun | M2: Perception, Cognition, Action, Security | Ed Core Wk5: document loaders + text splitting | 2.5h |
+| Tue 02 Jun | M2: Reflection, Tool-use, Planning patterns | Ed Core Wk5: embeddings + ChromaDB | 2.5h |
+| Wed 03 Jun | M2: ReAct pattern — Reason + Act cycles | Ed Core Wk5: LCEL retriever chain | 2.5h |
+| Thu 04 Jun | M3: LangChain data ingestion deep-dive | WAMS: FastAPI scaffold + Docker setup | 2.5h |
+| Fri 05 Jun | M3: Text splitting strategies | WAMS: wire RAG chain into FastAPI /query | 2.5h |
+| **Sat 06 Jun** | — | **LAB: wams-rag-service end-to-end with citations** | **3h** |
+| **Sun 07 Jun** | — | **LAB: Neo4j 50 nodes + multi-hop Cypher queries** | **3h** |
 | **TOTAL** | | | **18.5h** |
 
 ---
@@ -65,7 +65,7 @@ a source clause reference.
 
 ---
 
-## SAT 30 MAY — Sasmita M2: Perception, Cognition, Action, Security (1.5h)
+## MON 01 JUN — Sasmita M2: Perception, Cognition, Action, Security (1.5h)
 
 ### Theory — Agent internals: the four core modules
 
@@ -139,7 +139,7 @@ SECURITY
 
 ---
 
-## SAT 30 MAY — Self-Study: Ed Donner Core Wk5 — Document Loaders + Text Splitting (1h)
+## MON 01 JUN — Self-Study: Ed Donner Core Wk5 — Document Loaders + Text Splitting (1h)
 
 ### Theory — RAG pipeline stage 1: ingestion
 
@@ -251,7 +251,7 @@ Source: data/samsung_warranty_india_2024.pdf, Page: 3
 
 ---
 
-## SUN 31 MAY — Sasmita M2: Reflection, Tool-use, Planning (1.5h)
+## TUE 02 JUN — Sasmita M2: Reflection, Tool-use, Planning (1.5h)
 
 ### Theory — The three advanced agent patterns
 
@@ -349,7 +349,7 @@ Second attempt still low → escalate (never reflect more than once in prod)
 
 ---
 
-## SUN 31 MAY — Self-Study: Ed Core Wk5 — Embeddings + ChromaDB (1h)
+## TUE 02 JUN — Self-Study: Ed Core Wk5 — Embeddings + ChromaDB (1h)
 
 ### Theory — What embeddings actually are
 
@@ -415,7 +415,7 @@ for query in TEST_QUERIES:
 
 ---
 
-## MON 01 JUN — Sasmita M2: ReAct Pattern (1.5h)
+## WED 03 JUN — Sasmita M2: ReAct Pattern (1.5h)
 
 ### Theory — Reason + Act: the fundamental agentic loop
 
@@ -530,7 +530,7 @@ fraud_graph = workflow.compile()
 
 ---
 
-## MON 01 JUN — Self-Study: Ed Core Wk5 — LCEL Retriever Chain (1h)
+## WED 03 JUN — Self-Study: Ed Core Wk5 — LCEL Retriever Chain (1h)
 
 ### Theory — LCEL: LangChain Expression Language
 
@@ -650,7 +650,7 @@ if __name__ == "__main__":
 
 ---
 
-## TUE 02 JUN — Sasmita M3: LangChain Data Ingestion (1.5h)
+## THU 04 JUN — Sasmita M3: LangChain Data Ingestion (1.5h)
 
 ### Theory — LangChain document loaders
 
@@ -708,7 +708,7 @@ Priority 3 (Week 5+):
 
 ---
 
-## TUE 02 JUN — Self-Study: WAMS FastAPI Scaffold + Docker (1h)
+## THU 04 JUN — Self-Study: WAMS FastAPI Scaffold + Docker (1h)
 
 ### Build task — create `wams-rag-service` project structure
 
@@ -793,7 +793,7 @@ async def debug_retrieve(query: str, k: int = 4):
 
 ---
 
-## WED 03 JUN — Sasmita M3: Text Splitting Strategies (1.5h)
+## FRI 05 JUN — Sasmita M3: Text Splitting Strategies (1.5h)
 
 ### Theory — Chunk size experiments for WAMS
 
@@ -843,7 +843,7 @@ for name, splitter in configs:
 
 ---
 
-## WED 03 JUN — Self-Study: Wire RAG Chain into FastAPI /query (1h)
+## FRI 05 JUN — Self-Study: Wire RAG Chain into FastAPI /query (1h)
 
 ### Build task — complete `models.py` and test the full endpoint
 
@@ -918,7 +918,7 @@ curl "http://localhost:8001/debug/retrieve?query=Samsung+compressor+warranty&k=3
 
 ---
 
-## THU 04 JUN — Lab 1 (3h): wams-rag-service End-to-End
+## SAT 06 JUN — Lab 1 (3h): wams-rag-service End-to-End
 
 ### Objective
 By end of this lab, `POST http://localhost:8001/query` returns a correct,
@@ -1068,7 +1068,7 @@ if __name__ == "__main__":
 
 ---
 
-## FRI 05 JUN — Lab 2 (3h): Neo4j 50 Nodes + Multi-hop Queries
+## SUN 07 JUN — Lab 2 (3h): Neo4j 50 Nodes + Multi-hop Queries
 
 ### Objective
 Expand the Week 1 Neo4j graph from 20 → 50 nodes. Run 5 multi-hop Cypher
@@ -1167,7 +1167,7 @@ RETURN path;
 
 ---
 
-## Week 2 Checklist — Complete Before Saturday 30 May
+## Week 2 Checklist — Complete Before Monday 01 Jun
 
 > (Start of Week 3 — 07 Jun 2026)
 
